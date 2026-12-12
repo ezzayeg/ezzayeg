@@ -9,7 +9,7 @@
 ## Projects · مشاريع
 
 **brainrot-characters** — صفحة واحدة فيها ٣٠ شخصية Italian brainrot، كل واحدة بصورتها واسمها ووصف قصير، ولما تدوس على الكارت تسمع صوتها الأصلي.
-[الكود](https://github.com/kirollosu-lang/brainrot-characters) · [جرّبها](https://kirollosu-lang.github.io/brainrot-characters/)
+[الكود](https://github.com/ezzayeg/brainrot-characters) · [جرّبها](https://ezzayeg.github.io/brainrot-characters/)
 
 ---
 
@@ -19,4 +19,4 @@ Hi, I'm Ezzay. I make short tips in Egyptian Arabic, and I build small tools on 
 
 **Projects**
 
-- **brainrot-characters** — a single-page web app with 30 Italian brainrot characters, their images and their original voices. [Code](https://github.com/kirollosu-lang/brainrot-characters) · [Live demo](https://kirollosu-lang.github.io/brainrot-characters/)
+- **brainrot-characters** — a single-page web app with 30 Italian brainrot characters, their images and their original voices. [Code](https://github.com/ezzayeg/brainrot-characters) · [Live demo](https://ezzayeg.github.io/brainrot-characters/)
